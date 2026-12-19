@@ -2,8 +2,6 @@
 
 Lời giải 119 bài thi chọn học sinh giỏi Quốc gia môn Tin học (VOI) từ 2005 đến 2026, viết bằng C++17.
 
-> **Lưu ý.** Lời giải và hướng dẫn do AI (Claude) viết theo template và cách code của tác giả repo. Chưa bài nào được nộp thử trên VNOJ. Mỗi bài chỉ được đối chiếu với lời giải trâu trên test ngẫu nhiên nhỏ và chạy thử trên test lớn tự sinh. Khi đề chưa rõ, lời giải ghi rõ giả định ở cột Ghi chú. Hãy nộp thử trước khi tin.
-
 ## Cấu trúc
 
 - `<năm>/Bai<k>_<mã>/`: một bài. Gồm lời giải `<MÃ>.cpp`, `trau.cpp`, `sinh.cpp`, có thể có `checker.cpp`, và `README.md` hướng dẫn.
