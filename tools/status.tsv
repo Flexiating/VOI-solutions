@@ -1,0 +1,120 @@
+code	nam	bai	subs	kiem_tra	ghi_chu
+voi26_light	2026	1	sub1,sub23,sub4	mau+trau(300x4)+test lon 0.4s	sub4: BFS chung, z<=20 (kiem bang may)
+voi26_gift	2026	2	sub1,sub3,sub5	mau+trau(300x3)	persistent seg theo T
+voi26_post	2026	3	sub3,sub6	mau+trau(400x2)+lon 0.64s	good subsegments
+voi26_tet	2026	4	sub123,sub4	mau+trau(400x2)+lon 0.57s	AGC019B + DSU nguoc
+voi26_pine	2026	5	sub1,sub5	mau+trau(400x2)+lon 0.56s	HLD max + BIT
+voi26_camp	2026	6	full	mau + 5 subtask co A: du diem	Steiner, checker
+voi25_ship	2025	1	sub124,sub5	mau+trau(400x2)+lon 0.04s	binary lifting
+voi25_roai	2025	2	sub123,sub45	mau+trau hinh hoc(400x2)+lon 0.64s	quet su kien
+voi25_pnum	2025	3	sub1,sub7	mau+trau(200x2)+lon 0.43s	digit dp moment
+voi25_cycle	2025	4	sub1234,sub6	mau+trau(400x2)+lon 0.1s	median + BIT
+voi25_tseq	2025	5	sub1,sub2,sub5	mau+trau(400x3)+lon 0.97s	treap doan
+voi25_encode	2025	6	sub4,sub5	mau+trau(400x2)+lon 0.53s	SA counting
+voi24_three	2024	1	sub1,sub6	mau+trau(400+300 thua)+lon 0.52s	bestWithRow
+voi24_impeval	2024	2	sub1,sub5	mau+trau Floyd(500x2)	dominance
+voi24_fbuy	2024	3	sub1234,sub7	mau+trau(400x2)+lon 0.18s	BIT Euler + HLD theo loai
+voi24_wpro	2024	4	sub2,sub7	mau(3)+trau Dijkstra trang thai(300x2)	DP + extgcd
+voi24_netw	2024	5	sub1,sub6	mau+trau(400x2)+lon 0.18s	KRT + centroid
+voi24_noel	2024	6	sub1,sub5	mau+trau(400x2)+doi chieu vung xa(1800 truy van)+lon 0.6s	Fibonacci + lifting
+voi23_adn	2023	1	sub12,sub5	mau+trau(400x2)+lon	DP loi
+voi23_income	2023	2	sub1,sub5	mau+trau(500x2)+lon 0.2s	BFS nguoc + segtree xoa
+voi23_robot	2023	3	sub3,sub6	mau+trau(500x2)+doi chieu W=15 L=200 (40 bo)+lon 0.4s	profile cot + multiset
+voi23_whome	2023	4	sub1,sub4	mau(2)+trau khong gia su lien tiep(400x2)+lon	DP bitmask
+voi23_sdev	2023	5	sub1,sub6	mau+trau(400x2)+lon 0.5s	chat nhi phan + quet duong
+voi23_food	2023	6	sub2,sub6	mau+trau(500x2)+doi chieu sub2 (N=300,S=500)+lon 0.15s	DP DFS order + D&C
+voi22_pair	2022	1	sub1,sub5	mau+trau(500x2)+lon 0.75s	duong di + tham lam
+voi22_graph	2022	2	sub1,sub4	mau+trau liet ke do thi(400x2)	DP
+voi22_internet	2022	3	sub1,sub4	mau+trau Prim(500x2)+lon 0.22s	Manhattan MST
+voi22_sseq	2022	4	sub2,sub4	mau+trau(500x2)+lon	segtree quet
+voi22_paint	2022	5	sub2,sub4	mau+trau tap chua diem(600x2)+lon 0.4s	quet duong dinh vi diem
+voi22_matrix	2022	6	sub1,sub4	mau(2)+trau tham lam(300x2)+doi chieu sang toi 2e6	Lucy + xor
+voi21_noel	2021	1	sub2,sub3	mau+trau(400x2)+lon 0.31s	LCS thua
+voi21_comnet	2021	2	sub1,sub5	mau+trau(400x2)+lon	DP cay Steiner
+voi21_or	2021	3	sub1,sub5	mau+trau DP(300x2)+lon	SOS + Mobius
+voi21_bonus	2021	4	sub1,sub3	mau+trau DFS(500x2)+ep nhanh bac lon(300)+lon 0.5s	trie + chia can
+voi21_rmat	2021	5	sub1,sub5	mau+trau tim kiem tren ma tran(500x2)+trau 1 chieu(300)+lon 0.3s	doc lap hang/cot + 262144
+voi21_teamup	2021	6	sub12,sub5	mau+trau moi tap canh(500x2)+lon	do thi ham + theta
+voi20_bonus	2020	1	sub3	mau+trau de quy(400)+lon	DP doan
+voi20_bus	2020	2	sub2,sub4	mau+trau moi cap nguong(600x2)+lon	D&C + DSU hoan tac
+voi20_stars	2020	3	sub12,sub4	mau+trau dem o(500x2)+lon	dung lai da giac + quet
+voi20_light	2020	4	sub1,sub3	mau+trau moi so lan bam(500x2)+lon	tham lam bi ep
+voi20_building	2020	5	sub1,sub3	mau+trau xoa tung canh(600x2)+lon	cau
+voi20_equake	2020	6	sub3	mau+trau moi tap(500)+checker ke hoach+lon	DP cai tui tren cay
+voi19_solpin	2019	1	sub1,sub3	mau+trau tung lenh(400x2)+lon	dich vong + tong tien to
+voi19_workout	2019	2	sub5	mau+trau moi duong/gio(500)+lon	DP 3^5 tren DAG
+voi19_aspal	2019	3	sub1,sub4	mau+trau hoan vi(300x2)+lon 50000 chu so	du mod 4 + digit DP theo lop
+voi19_comstr	2019	4	sub1,sub3	mau+trau moi cach doi(500x2)	gom theo nguon + tham lam
+voi19_efill	2019	6	sub1,sub4	mau+trau tam phan 4 chieu(120x2)+hinh vuong lon	Melzak
+voi19_robot	2019	5	sub1,sub4	mau+trau tim moi duong(900x2)+lon	plug DP 3 hang
+voi18_robot	2018	1	sub1,sub2	mau+trau mo phong(600x2)+lon	chu trinh trang thai
+voi18_queue	2018	2	sub1,sub4	mau+trau Kuhn(500x2)+lon	chat nhi phan + tham lam
+voi18_bonus	2018	4	sub1,sub4	mau+trau danh dau(500x2)	bao ham loai tru
+voi18_blgame	2018	3	sub1,sub4	mau+trau BFS tap o(500x2)+lon 124MB	BFS 6 huong dat
+voi18_specone	2018	5	sub1,sub3	mau+trau lap den on dinh(500x2)	lan truyen dem K
+voi18_sequence	2018	6	sub4,sub5	mau+trau DP gia tri(500x2)+checker	slope trick
+voi17_virus	2017	1	sub1,sub3	mau+trau moi doan(300x2)	cua so theo do lech
+voi17_fibseq	2017	2	sub3,sub6	mau+trau tap con(400x2)+checker	Dirichlet tong tien to
+voi17_bgame	2017	3	sub2,sub3	mau+trau moi tap canh Euler(500x2)	rung khung lon nhat + LCA max
+voi17_metro	2017	4	sub3	mau+trau Bellman-Ford trang thai canh(500)	Dijkstra chi phi tach
+voi17_qpalin	2017	5	sub5	mau+trau liet ke(500)	DP mat na + __int128
+voi17_highway	2017	6	sub1,sub3	trau moi cap(900x2)+checker+luoi 2e5 dinh	quet + helper
+seq198	2016	1	sub1,sub2	mau+trau tap con(500x2)	DP khoi 9 mat na
+vohaucan	2016	2	sub1,sub2	mau+trau thu moi n(600x2)+doi chieu sub1/sub2 400 test lon	jeep + gop buoc
+rbull	2016	4	sub1,sub3	mau+trau moi tam/ban kinh(500x2)+checker+lon	BFS trung diem + toa do xoay
+idcode	2016	3	sub3	mau+checker mo phong nhan(500)+lon 2e6 canh	LexBFS trie; chi dam bao nhan KHONG GIAM - neu VNOJ cham chat co the sai
+voiexam	2016	5	sub2	mau+trau quay lui(500)+checker cu phap/gia tri	ghep cap Kuhn
+vodoncay	2016	6	sub3	mau+trau BFS bitmask(600)+checker mo phong+n=4e6	domino + DP + thu tu cua
+tfield	2015	1	sub3	mau+trau thu moi tap doi mau(500)	sap theo dien tich + hai con tro
+cryptkey	2015	2	sub2	mau+trau dong tap(600)	dan phan phoi: gcd theo tung p^e
+reform	2015	3	sub3	mau+trau thu het(500)+lon	cau + dem theo so thanh phan
+mincut	2015	4	sub2,sub3	mau+trau(400x2)+1e6 truy van 0.1s	tien to 2D + chat nhi phan
+vodivide	2015	5	sub3	mau+trau DP(600)+checker	Hall + heap; bang a coi Son duoc chon
+voitsort	2015	6	sub1,sub3	mau+trau(500x3)+n=1000 k=1e6	231-avoiding, dem tien to Catalan mod 2^64
+minroad	2014	1	sub2,sub3	mau+trau(500x3)	hai con tro
+lcs2x	2014	2	sub3	mau+trau bitmask(600)	kieu LCIS O(mn)
+aznet	2014	3	sub3	mau+trau tap con(600)+checker	matroid: doan [kmin,kmax]
+ballgmvn	2014	4	sub3	mau+trau(600)+checker+N=2000	chuan hoa huong quanh tung diem
+qos	2014	5	sub3	mau+trau DFS(600)+lon	phi du + dem DP + di theo k
+jobset	2014	6	sub3	mau+trau bitmask(600)+lon	maximum closure / Dinic
+bonus13	2013	1	sub1	mau+trau(150)	mat na 64 bit; coi quan khong chan nhau (theo dinh nghia de)
+message1	2013	2	sub3	mau+trau(500); ~0.4s/test 100x100 ngau nhien	do lech + histogram; gia su M <= 100
+comnet	2013	3	sub3	mau+trau liet ke cay khung(500)+M=1e6 Q=30 0.18s	DSU canh nhe hon; gia dinh doc lap
+stmerge	2013	4	sub2	mau+trau bitmask(500)+1000x1000	DP 2 trang thai
+tours13	2013	5	sub3	mau+trau Floyd(500)+n=1000 m=1e5	Dijkstra tu moi dinh + cat som
+organ	2013	6	sub3	mau+trau(500)+10 test n=200	so Euler + DP chia lo, so lon
+ham12	2012	1	sub2	mau+trau(500)+worst 0.05s	nhan doi xau vong
+travel12	2012	2	sub3	mau+trau+checker(600)+do thi khong C4 4514 dinh	xep hang theo bac O(m sqrt m)
+move12	2012	3	sub2	mau+trau hoan vi(500)+n=1e4	chat nhi phan + tham lam heap
+fibval	2012	4	sub2	mau+trau(400)+tu kiem cong thuc L 65..400	chu ky Pisano 16 + Fine-Wilf
+robocon	2012	5	sub3	mau+trau BFS cap(400)+n=500	bitset theo hang
+cross12	2012	6	sub2	mau+trau Dijkstra trang thai(500)+lon	tham lam qua cau + den pin
+bonus	2011	1	sub2	mau+trau(500)	tong tien to 2D
+colorec	2011	2	sub2	mau+trau(400)+n=1e5 0.15s	cap cot + dem cap mau
+treeline	2011	3	sub2	mau+trau(400)	tranh 321: hau to tang + Catalan mod 1e9 qua thua so nguyen to
+bwpoints	2011	4	sub2	mau+trau DP(500)	tham lam cap ke nhau
+parigame	2011	5	sub2	mau+trau de quy(500)	tro choi het nuoc thi thua, DP chan le
+upgranet	2011	6	sub2	mau+trau Floyd max-min(500)	cay khung lon nhat + LCA min
+lnacs	2010	1	sub1	mau+trau bitmask(500)	LCS bien the
+stable	2010	2	sub1	mau+trau liet ke duong(500)	BFS dem duong, bo canh trung
+taxid	2010	3	sub2	mau+trau liet ke(500)	dem chu so + chat nhi phan; doc c den het file
+linegame	2009	1	sub2	mau+trau bitmask(500)	DP 2 trang thai
+stnode	2009	2	sub2	mau+trau bo tung dinh(600)	duong s-t + loang theo far
+pagoda	2009	3	sub2	mau+trau hoan vi(800+600 co dap an)+n=2e5	thu tien to dai nhat + dung khoi bang so sanh manh/bam
+nksgame	2008	1	sub2	mau+trau(500)	sap + chat nhi phan
+nkjump	2008	2	sub2	mau+trau(500)	DP tren DAG, j khac i
+nkgifts	2008	3	sub2	mau+trau mo phong luoi(500)+k=40	theo doi mot o, __int128
+qbmseq	2007	1	sub1	mau+trau(500)	so tam giac: 8x+1 chinh phuong
+qbmarket	2007	2	sub2	mau+trau(500)+n=500 s=1e5	balo dem tong truot; long long, gia su vua 64 bit
+qbrobot	2007	3	sub2	mau+trau liet ke duong(600)	DAG duong nhanh nhat + chat nhi phan w
+qbselect	2006	1	sub2	mau+trau bitmask(500)	DP mat na 4 bit
+qbbishop	2006	2	sub2	mau+trau lap(500)	BFS truot cheo
+qbcirarc	2006	3	sub2	mau+trau liet ke chu trinh(600)+n=1000 m=2e4	mot chu trinh + thu bo tung canh; -1 khi khong co
+qbchange	2006	4	sub2	mau+trau vet can(400)+10x10	buoc an toan + re nhanh + nho trang thai
+nkonearc	2006	5	sub2	mau+trau them moi canh(400)+checker	SCC chuoi -> luon YES, noi cuoi ve dau
+nkpath	2006	6	sub2	mau+trau DFS(400)+100x100 0.09s	DP dem duong gcd
+nkmaxseq	2006	7	sub2	mau+trau(600)	min tien to / max hau to + hai con tro
+qbsegpar	2005	1	sub2	mau+trau(800)+n=15000 0.06s	chat nhi phan + min/max so doan bang Fenwick
+qbfirewk	2005	2	sub2	mau+trau liet ke(500)+n=30 m=32	Burnside + automaton KMP; __int128
+collect	2005	3	sub2	mau+trau DFS(600)	BFS 125 trang thai; doc quy tac toi het file
+steel	2005	4	sub2	mau+trau moi thu tu cat(400)	moi dinh: canh cat truoc tra phan keo dai
