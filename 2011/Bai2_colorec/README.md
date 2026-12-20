@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/colorec](https://oj.vnoi.info/problem/colorec) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Tọa độ nằm trong [−200, 200] nên đặt các điểm lên lưới 401×401 (ô lưu màu, 0 nếu trống). Hình chữ nhật xác định bởi hai cột x1 < x2 và hai hàng y1 < y2.

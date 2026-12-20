@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi19_solpin](https://oj.vnoi.info/problem/voi19_solpin) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Lệnh R và D chỉ là dịch vòng cả bảng. Sau tổng cộng X lệnh R và Y lệnh D, ô (i, j) mang giá trị gốc của ô ((i + Y) mod m, (j + X) mod n). Chỉ cần giữ X mod n và Y mod m.

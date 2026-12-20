@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi22_pair](https://oj.vnoi.info/problem/voi22_pair) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Cố định tổng nhỏ nhất s; hai giá trị x, y ghép được khi x + y ∈ [s, s + d] (d ≤ 1). Mỗi giá trị x chỉ có tối đa hai bạn: s − x và s + 1 − x, nên đồ thị trên các giá trị là các đường đi (…, m+1, m−1, m+2, m−2, …); riêng giá trị m có 2m = s hoặc s + 1 ghép được với chính nó và luôn nằm ở đầu đường. Trên một đường đi có sức chứa cnt, ghép tham lam từ đầu lá (đầu không phải m) là tối ưu; tới m thì phần còn lại tự ghép từng đôi.

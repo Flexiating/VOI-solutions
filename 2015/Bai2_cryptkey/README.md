@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/cryptkey](https://oj.vnoi.info/problem/cryptkey) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 S là dàn (lattice) sinh bởi các a_i với hai phép gcd và lcm. Dàn ước số là dàn phân phối, nên mọi phần tử của S có dạng lcm của vài số, mỗi số là gcd của một tập con các a_i.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi19_comstr](https://oj.vnoi.info/problem/voi19_comstr) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Mỗi kí tự của F_k là bản sao của một vị trí trong B = v + u = S[1..m1+m2]. Tạo mảng "nguồn" của m vị trí đầu bằng cách ghép mảng chỉ số theo luật Fibonacci (O(m log m)). F_k luôn bắt đầu bằng B, nên m1+m2 vị trí đầu luôn khớp.

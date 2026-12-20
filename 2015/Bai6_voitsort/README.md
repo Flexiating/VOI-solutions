@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voitsort](https://oj.vnoi.info/problem/voitsort) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Thứ tự sau của cây Cartesian (gốc là max) chính là kết quả sắp xếp bằng một ngăn xếp: đẩy lần lượt, trước khi đẩy x thì lấy ra mọi phần tử nhỏ hơn x. Vì vậy hoán vị có tính chất TSort ⇔ sắp được bằng một ngăn xếp ⇔ không chứa mẫu 231.

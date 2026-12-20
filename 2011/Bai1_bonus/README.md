@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/bonus](https://oj.vnoi.info/problem/bonus) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Dựng mảng tổng tiền tố 2 chiều P. Tổng hình vuông k×k có góc dưới phải (i, j) là P[i][j] − P[i−k][j] − P[i][j−k] + P[i−k][j−k]. Thử mọi (i, j) với i, j ≥ k và lấy lớn nhất. O(n²); dữ liệu tới 10^6 số nên đọc bằng fread.

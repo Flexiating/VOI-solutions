@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi26_tet](https://oj.vnoi.info/problem/voi26_tet) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Số dãy khác nhau nhận được sau không quá một phép đảo bằng 1 + số cặp (i < j) có B_i ≠ B_j (giống AtCoder AGC019 B). Vậy độ đa dạng của đoạn dài M là 1 + C(M, 2) − tổng C(cnt_v, 2).

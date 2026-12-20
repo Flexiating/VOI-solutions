@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/reform](https://oj.vnoi.info/problem/reform) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Gọi c là số thành phần liên thông (đếm cả đỉnh lẻ). Bỏ một cạnh rồi thêm một cạnh chỉ giảm số thành phần đi nhiều nhất 1.

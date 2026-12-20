@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/nkgifts](https://oj.vnoi.info/problem/nkgifts) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Không cần mô phỏng cả tấm bánh, chỉ cần theo dõi ô có đồng xu: hàng r, cột c, tầng l (tính từ trên) trong chồng cao h, cạnh S.

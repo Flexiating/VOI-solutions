@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi20_bus](https://oj.vnoi.info/problem/voi20_bus) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Sắp các tuyến A và B theo giá tăng dần. Nếu dùng i tuyến A rẻ nhất, gọi g(i) là số tuyến B rẻ nhất ít nhất cần thêm để s và t liên thông; số tiền = giá A thứ i + giá B thứ g(i). Đáp số là min theo i.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi17_highway](https://oj.vnoi.info/problem/voi17_highway) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Quét đường thẳng đứng qua các đỉnh theo thứ tự (x, y). Trạng thái là tập các đoạn đang cắt đường quét, sắp từ dưới lên; chúng chia đường quét thành các "khe". Mỗi khe lưu helper = đỉnh gần nhất đã chạm vào khe (giống thuật toán chia đa giác thành các phần đơn điệu).

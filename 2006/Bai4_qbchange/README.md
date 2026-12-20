@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qbchange](https://oj.vnoi.info/problem/qbchange) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Kiểm tra hai ô nối được: BFS 0-1 trên lưới mở rộng thêm một viền ngoài, trạng thái (ô, hướng, số lần rẽ ≤ 2), chỉ đi qua ô trống hoặc ngoài bảng.

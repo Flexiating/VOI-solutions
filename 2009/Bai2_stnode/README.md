@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/stnode](https://oj.vnoi.info/problem/stnode) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Nút xung yếu phải nằm trên mọi đường đi từ s tới t, nên trước hết tìm một đường bất kỳ P = p0 (= s), p1, …, pk (= t) bằng BFS.

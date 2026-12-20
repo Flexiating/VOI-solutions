@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/comnet](https://oj.vnoi.info/problem/comnet) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Cạnh k = (u, v, w) nằm trong ít nhất một cây khung nhỏ nhất khi và chỉ khi u và v KHÔNG liên thông bằng các cạnh có trọng số nhỏ hơn hẳn w. Một cạnh không nằm trong cây khung nhỏ nhất nào thì cũng không phải cầu (cầu có mặt trong mọi cây khung). Vì vậy đáp án là YES khi và chỉ khi u, v liên thông bằng các cạnh khác có trọng số < w_k.

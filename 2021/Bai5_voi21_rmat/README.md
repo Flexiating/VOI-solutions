@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi21_rmat](https://oj.vnoi.info/problem/voi21_rmat) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Gộp hai hàng không làm đổi tổng của từng cột, gộp hai cột không làm đổi tổng từng hàng. Vậy thao tác theo hàng và theo cột độc lập: đáp số = (số hàng ít nhất) × (số cột ít nhất), mỗi chiều là bài 1 chiều trên dãy tổng: gộp hai số kề nhau bằng nhau thành tổng của chúng.

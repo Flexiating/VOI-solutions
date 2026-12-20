@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qbselect](https://oj.vnoi.info/problem/qbselect) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Quy hoạch động theo cột. Trạng thái là mặt nạ 4 bit các ô được chọn trong cột: không có hai bit kề nhau (chỉ 8 mặt nạ hợp lệ), và mặt nạ của hai cột liên tiếp không được có bit chung. dp[s] = trọng lượng lớn nhất tới cột hiện tại khi cột này chọn mặt nạ s. O(n·8·8).

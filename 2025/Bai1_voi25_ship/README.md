@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi25_ship](https://oj.vnoi.info/problem/voi25_ship) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Quy hoạch động theo thứ tự nhiệm vụ: dp[v] = tổng thưởng lớn nhất khi đang đứng ở đảo v (ban đầu chỉ dp[1] = 0). Nhiệm vụ (U, V) chỉ làm được nếu đang ở U: dp[V] = max(dp[V], dp[U] + max trọng số trên đường U → V). Đáp án là max dp.

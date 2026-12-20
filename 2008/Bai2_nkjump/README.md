@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/nkjump](https://oj.vnoi.info/problem/nkjump) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Có mũi tên i → k khi a_k = a_i + a_j với j là một vòng tròn khác i (ví dụ của đề cho thấy không được dùng cùng một vòng tròn hai lần). Vì a_k > a_i nên đồ thị không có chu trình; sắp theo giá trị tăng dần và tính dp[k] = 1 + max dp[i] trên các i có mũi tên tới k.

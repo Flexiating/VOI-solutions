@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/lcs2x](https://oj.vnoi.info/problem/lcs2x) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Giống bài dãy con chung tăng dài nhất (LCIS). dp[j] = độ dài dãy dài nhất kết thúc tại b_j. Với mỗi a_i, quét j từ trái sang phải và giữ best = max dp[j'] với j' < j và 2·b_j' ≤ a_i; nếu a_i = b_j thì dp[j] = max(dp[j], best + 1). O(mn) mỗi bộ.

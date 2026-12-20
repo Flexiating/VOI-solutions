@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi18_queue](https://oj.vnoi.info/problem/voi18_queue) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Phục vụ được k xe đầu khi và chỉ khi k đoạn [a_i, b_i] đầu tiên ghép được với k điểm đỗ khác nhau. Nếu k xe ghép được thì mọi k' < k cũng được, nên chặt nhị phân k.

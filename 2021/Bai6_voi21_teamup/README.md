@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi21_teamup](https://oj.vnoi.info/problem/voi21_teamup) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Mỗi nhân viên cho một cạnh (i, p_i, w_i), nên mỗi thành phần liên thông có đúng một chu trình. Chia được hai nhóm ⇔ đồ thị hai phía ⇔ không còn chu trình lẻ. Giả định 0: cộng cạnh nhỏ nhất của mỗi chu trình lẻ.

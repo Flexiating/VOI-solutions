@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi19_workout](https://oj.vnoi.info/problem/voi19_workout) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Dijkstra từ điểm đầu và điểm cuối của mọi người. Cạnh u→v "tốt" với người i nếu nó nằm trên một đường ngắn nhất của cả Nam lẫn người i, cùng chiều u→v.

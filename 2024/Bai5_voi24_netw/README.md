@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi24_netw](https://oj.vnoi.info/problem/voi24_netw) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Dựng cây Kruskal bằng cách thêm cạnh theo giới hạn giảm dần. Khi cạnh (a, b, w) nối thành phần A (chứa a) với B (chứa b), mọi cặp r ∈ A, x ∈ B có Cmin = w và D(r, x) = d(r, a) + 1 + d(b, x). Vậy mỗi r ∈ A được cộng w·[|B|·(d+1)² + 2(d+1)·S1 + S2] với d = d(r, a), S1 = Σ_{x∈B} d(b, x), S2 = Σ d(b, x)²: một đa thức bậc 2 theo khoảng cách tới a (tương tự cho r ∈ B).

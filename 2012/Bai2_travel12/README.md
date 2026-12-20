@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/travel12](https://oj.vnoi.info/problem/travel12) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Tìm chu trình độ dài 4. Xếp hạng các đỉnh theo bậc tăng dần. Với mỗi đỉnh u, duyệt các đỉnh v kề u có hạng nhỏ hơn u, rồi các đỉnh w kề v có hạng nhỏ hơn u. Nếu w đã được đánh dấu trong lượt của u qua một đỉnh v' khác thì u − v' − w − v là chu trình cần tìm; nếu chưa thì đánh dấu w kèm v.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/robocon](https://oj.vnoi.info/problem/robocon) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Hai robot phải di chuyển liên tục nên chỉ cần biết tập ô mỗi robot có thể đứng đúng tại thời điểm t. Lưu tập đó theo từng hàng dưới dạng bitset các cột.

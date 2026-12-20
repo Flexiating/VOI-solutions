@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/aznet](https://oj.vnoi.info/problem/aznet) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Chi phí chỉ phụ thuộc k = số kênh A trong cây: a_k + b_(n−1−k) (coi a_0 = b_0 = 0). Theo tính chất matroid, các giá trị k làm được tạo thành một đoạn liên tục [kmin, kmax]: kmax = số cạnh khi dựng cây khung chỉ bằng cạnh A trước (Kruskal ưu tiên A); kmin = số cạnh A phải thêm khi đã dùng hết cạnh B trước.

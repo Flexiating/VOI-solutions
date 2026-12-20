@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi21_or](https://oj.vnoi.info/problem/voi21_or) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Gọi cnt[mask] = số a_i là tập con của mask (tính bằng tổng trên tập con – SOS DP, 20 bit). Khi đó C(cnt[mask], k) = số bộ k chỉ số có OR là tập con của mask. Lấy hiệu trên tập con (Möbius ngược) được f[v] = số bộ có OR đúng bằng v. Đáp số = Σ f[v] với L ≤ v ≤ R và v chia hết cho 3. O(20 · 2^20).

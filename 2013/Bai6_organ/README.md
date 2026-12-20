@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/organ](https://oj.vnoi.info/problem/organ) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Số loại đàn từ một lô con k ống chỉ phụ thuộc k: f(k) = số hoán vị có không quá w vị trí giảm = tổng các số Euler A(k, d) với d ≤ w, trong đó A(k, d) = (d+1)·A(k−1, d) + (k−d)·A(k−1, d−1).

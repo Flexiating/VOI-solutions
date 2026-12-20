@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi24_three](https://oj.vnoi.info/problem/voi24_three) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Tăng trạm t ở (r, c) thêm D: cấu hình nào phủ trạm t (chứa hàng r hoặc cột c) thì tăng đúng D, cấu hình khác giữ nguyên. Vì vậy đáp án mới = max(đáp án cũ, X + D) với X = cấu hình tốt nhất (theo trọng số cũ) chứa hàng r hoặc cột c. Chỉ cần tính bestWithRow[r] cho mọi hàng; đổi vai hàng/cột để có bestWithCol.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi22_matrix](https://oj.vnoi.info/problem/voi22_matrix) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Tô tham lam từng ô (giá trị nhỏ nhất không xung đột) cho ma trận nhỏ nhất theo từ điển, vì luôn hoàn thành được. Thử với ma trận nhỏ thấy A[i][j] = (g(i) xor g(j)) + 1, trong đó g(1) = 0 và g(i) = k nếu ước nguyên tố nhỏ nhất của i là số nguyên tố thứ k (đã đối chiếu với cách tô tham lam tới 120 × 120).

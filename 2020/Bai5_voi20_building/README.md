@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi20_building](https://oj.vnoi.info/problem/voi20_building) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Hai toà nhà liền kề khi cạnh phải của toà này nằm trên cùng đường x với cạnh trái của toà kia và hai đoạn y giao nhau (kể cả chỉ một điểm, tức chạm góc), hoặc tương tự với cạnh trên/cạnh dưới. Gom các cạnh theo toạ độ; trên mỗi đường các đoạn cùng loại rời nhau (chỉ có thể chạm đầu mút) nên với mỗi đoạn chặt nhị phân rồi duyệt các đoạn giao. Khử cạnh trùng (cặp chạm góc được thấy hai lần), số cạnh O(n).

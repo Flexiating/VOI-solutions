@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi17_metro](https://oj.vnoi.info/problem/voi17_metro) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Chi phí chuyển tuyến F(i, j) = i·δ + j tách được thành hai phần: i·δ trả khi đến một ga bằng tuyến i (nếu còn đi tiếp), j trả khi rời ga bằng tuyến j (nếu không phải lần đi đầu tiên). Vì vậy chỉ cần Dijkstra trên đỉnh với trạng thái "đang ở ga x, sẵn sàng đi tiếp" (đã trả phần đến), cộng thêm hai trạng thái riêng: "xuất phát ở u" (đi tuyến đầu không trả j) và "đã đến v" (tuyến cuối không trả i·δ).

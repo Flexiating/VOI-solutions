@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/vodoncay](https://oj.vnoi.info/problem/vodoncay) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Tính tầm đổ theo hiệu ứng domino: L[i] là cây trái nhất bị đổ khi cây i đổ sang trái, R[i] tương tự sang phải. Dùng ngăn xếp: khi xét i, nuốt các cây trên ngăn xếp nằm trong tầm trực tiếp của i và mở rộng tầm bằng tầm của chúng. O(n).

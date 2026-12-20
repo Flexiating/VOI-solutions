@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi19_robot](https://oj.vnoi.info/problem/voi19_robot) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Quy hoạch động "cắm chốt" (plug DP) từng ô trên lưới 3 hàng. Biên gồm 4 cạnh: 3 cạnh ngang (mỗi hàng một cạnh) và cạnh dọc phía trên ô đang xét. Mỗi cạnh trên biên có thể trống, là đầu mở của một đoạn đã nối với S hoặc T (ghi kèm số ô '*' đã dùng, 0 hoặc 1), hoặc là một đầu của đoạn chưa có đầu mút (đoạn đó có hai đầu mở cùng trên biên, đánh số cặp 0/1).

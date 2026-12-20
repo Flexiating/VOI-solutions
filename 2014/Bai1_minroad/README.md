@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/minroad](https://oj.vnoi.info/problem/minroad) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Sắp các cây theo vị trí. Đoạn đường tối ưu luôn bắt đầu và kết thúc tại một cây. Dùng hai con trỏ: tăng đầu phải r, rồi đẩy đầu trái l sang phải chừng nào bỏ cây l vẫn còn đủ a cây tùng và b cây trúc. Nếu đoạn [l, r] đủ thì cập nhật d_r − d_l. O(n log n).

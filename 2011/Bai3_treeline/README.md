@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/treeline](https://oj.vnoi.info/problem/treeline) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Hàng cây hợp lệ là hoán vị không có 3 phần tử giảm dần (tránh mẫu 321).

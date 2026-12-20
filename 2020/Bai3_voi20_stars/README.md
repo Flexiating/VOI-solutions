@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi20_stars](https://oj.vnoi.info/problem/voi20_stars) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Sau d ngày, chòm sao s quay tổng cộng (r_s · d) mod 360 độ quanh ngôi sao 1 (quay 90° theo chiều kim đồng hồ: (dx, dy) → (dy, −dx)).

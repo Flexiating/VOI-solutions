@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi21_bonus](https://oj.vnoi.info/problem/voi21_bonus) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Quy hoạch động từ phải sang trái: dp[i] = p_i + max dp[j] (j > i) qua hai loại bước.

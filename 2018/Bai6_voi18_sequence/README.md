@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi18_sequence](https://oj.vnoi.info/problem/voi18_sequence) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Đặt c_i = a_i − i và d_i = b_i − i: B tăng chặt ⇔ D không giảm, và |a_i − b_i| = |c_i − d_i|. Bài toán thành hồi quy đơn điệu theo chuẩn L1.

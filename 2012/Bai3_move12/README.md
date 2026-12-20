@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/move12](https://oj.vnoi.info/problem/move12) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Chặt nhị phân thời điểm T. Trong thời gian T, cảnh sát hàng i đi được tối đa ⌊T / t_i⌋ cạnh, nên có thể đứng ở mọi cột trong đoạn [c_i − ⌊T/t_i⌋, c_i + ⌊T/t_i⌋] (cắt theo [1, n]).

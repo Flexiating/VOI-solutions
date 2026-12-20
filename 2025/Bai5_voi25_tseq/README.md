@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi25_tseq](https://oj.vnoi.info/problem/voi25_tseq) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Dãy B luôn gồm các đoạn số liên tiếp (mỗi lần cắt từ A là một đoạn [lo, lo + K − 1]). Lưu B bằng treap ẩn theo vị trí, mỗi nút là một đoạn (lo, len), giữ tổng độ dài và tổng giá trị (tổng đoạn tính bằng công thức cấp số cộng). Cần biết vị trí của giá trị X: map từ đầu đoạn → nút, rồi đi lên theo con trỏ cha để tính thứ hạng. Khi tách treap giữa một đoạn thì cắt nút đó làm hai.

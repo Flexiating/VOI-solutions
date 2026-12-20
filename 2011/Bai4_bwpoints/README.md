@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/bwpoints](https://oj.vnoi.info/problem/bwpoints) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Sắp 2n điểm theo tọa độ. Mỗi đoạn nối điểm đen với điểm trắng luôn chứa một cặp điểm kề nhau (theo thứ tự đã sắp) khác màu, và có thể thay đoạn bằng cặp đó mà không đụng các đoạn khác. Vậy chỉ cần chọn nhiều nhất các cặp kề nhau khác màu không dùng chung điểm.

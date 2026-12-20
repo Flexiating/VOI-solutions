@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/nkmaxseq](https://oj.vnoi.info/problem/nkmaxseq) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Đặt S là tổng tiền tố. Cần max (j − i) với S[j] − S[i] ≥ p. Đặt mn[i] = min(S[0..i]) và mx[j] = max(S[j..n]); cả hai không tăng theo chỉ số. Hai con trỏ: nếu mx[j] − mn[i] ≥ p thì đoạn độ dài j − i khả thi, tăng j để thử dài hơn; ngược lại tăng i. O(n). Không có đoạn nào thỏa thì in −1.

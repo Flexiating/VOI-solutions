@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/seq198](https://oj.vnoi.info/problem/seq198) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Giữ lại nhiều phần tử nhất (đếm cả phần tử trùng giá trị, vì hiệu 0 không cấm). Viết x = 9·k + r với 0 ≤ r ≤ 8. Các cặp xung đột (hiệu 1, 8, 9): trong cùng khối k là r với r+1 và cặp (0, 8); giữa khối k và khối k+1 là cùng r (hiệu 9), r với r−1 ở khối sau (hiệu 8), và 8 với 0 ở khối sau (hiệu 1). Hai khối cách nhau ≥ 2 không xung đột.

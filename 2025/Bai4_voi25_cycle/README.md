@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi25_cycle](https://oj.vnoi.info/problem/voi25_cycle) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Hai lớp độc lập: tổng chi phí = chi phí đưa lớp Toán vào khối M ô liên tiếp bắt đầu s + chi phí đưa lớp Văn vào khối L ô bắt đầu t, với t nằm trong phần vòng tròn còn trống (cửa sổ dài N − M − L + 1, lấy min bằng deque). Chi phí đưa một nhóm vào khối trên vòng tròn = min theo c của Σ|F_i − c|, F_i = (số người ở 1..i) − (số ô của khối trong 1..i), c là trung vị.

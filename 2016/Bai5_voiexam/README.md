@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voiexam](https://oj.vnoi.info/problem/voiexam) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Mỗi biểu thức có tối đa 4 toán hạng nên chỉ có tối đa 5 cách đặt ngoặc (số Catalan), mỗi cách cho một giá trị. Giá trị có thể tới 1e24 nên tính bằng __int128.

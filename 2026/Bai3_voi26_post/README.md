@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi26_post](https://oj.vnoi.info/problem/voi26_post) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Đoạn [L, R] toàn vẹn khi mọi vị trí i trong đoạn có lần xuất hiện đầu và cuối của A_i đều nằm trong đoạn. Với R cố định, đặt f(L) = số vị trí i trong [L, R] có last > R cộng số vị trí i trong [L, R] có first < L. Đoạn [L, R] toàn vẹn khi f(L) = 0.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi18_specone](https://oj.vnoi.info/problem/voi18_specone) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Vì được chọn thứ tự tin nhắn, một người trở thành đặc biệt ngay khi đã nhắn với ít nhất K người (khác nhau) đã đặc biệt: xếp các tin nhắn đó sau thời điểm những người kia đặc biệt. Thêm người đặc biệt chỉ giúp người khác, nên tập lớn nhất là bao đóng lan truyền.

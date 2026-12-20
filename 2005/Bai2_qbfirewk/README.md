@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qbfirewk](https://oj.vnoi.info/problem/qbfirewk) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Mã hoa là phép quay nhỏ nhất theo từ điển của một dãy vòng độ dài L = 2n (màu kề nhau lệch đúng 1). Vậy p = số lớp tương đương theo phép quay có đúng k cánh màu C. Đếm bằng bổ đề Burnside: p = (1/L)·Σ_{d | L} φ(L/d)·Fix(d), với Fix(d) = số dãy vòng độ dài d có đúng k/(L/d) cánh màu C, đếm bằng DP (vị trí, màu cuối, số cánh màu C), chốt màu đầu.

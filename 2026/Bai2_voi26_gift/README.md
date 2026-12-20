@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi26_gift](https://oj.vnoi.info/problem/voi26_gift) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Chọn T túi, mỗi túi K món khác loại tương đương chọn c_i món loại i với c_i ≤ min(S_i, T) và tổng c_i = T·K (xếp vòng tròn vào T túi). Vậy chi phí nhỏ nhất là lấy T·K món rẻ nhất, mỗi loại tối đa min(S_i, T) món. Bỏ một túi thì chi phí giảm, nên chi phí tăng theo T và loại 2 chặt nhị phân T.

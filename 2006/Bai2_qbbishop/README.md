@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qbbishop](https://oj.vnoi.info/problem/qbbishop) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 BFS trên các ô của bàn cờ. Từ mỗi ô, quân tượng trượt theo 4 hướng chéo cho tới khi gặp quân cờ hoặc mép bàn; mọi ô đi qua đều tới được bằng 1 nước. O(n²·4n) ≈ 3·10^7 với n = 200.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi26_camp](https://oj.vnoi.info/problem/voi26_camp) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Bài cây Steiner Euclid, chấm theo độ dài. Với K ≤ 10 điểm trên đường tròn (vị trí lồi): với mọi tập con T, thử mọi cây Steiner đầy đủ phẳng (lá theo thứ tự trên đường tròn, có Catalan(|T| − 2) cấu trúc), tối ưu vị trí điểm Steiner bằng lặp Weiszfeld (mỗi điểm về điểm Fermat của 3 láng giềng). Sau đó DP trên tập con ghép các thành phần đầy đủ thành cây: f(S) = min f((S \ T) ∪ {v}) + full(T). Đạt đủ điểm cả 5 subtask có số liệu trong đề; có checker.cpp để tính độ dài.

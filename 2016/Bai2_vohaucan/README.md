@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/vohaucan](https://oj.vnoi.info/problem/vohaucan) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Bài toán "xe chở xăng qua sa mạc". Chuyển toàn bộ xăng lần lượt qua từng đoạn giữa hai bể liên tiếp (độ dài d = D, đoạn cuối có thể ngắn hơn); lượng xăng ở mỗi bể càng nhiều càng tốt vì hàm chuyển là đơn điệu.

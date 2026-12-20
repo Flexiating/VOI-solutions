@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/message1](https://oj.vnoi.info/problem/message1) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Một hình chữ nhật chung tương ứng với một độ lệch (dx, dy) giữa vị trí trong A và trong B. Với mỗi độ lệch, đánh dấu ô (i, j) là khớp nếu A[i][j] = B[i+dx][j+dy] trên phần giao, rồi tìm hình chữ nhật toàn ô khớp lớn nhất bằng kỹ thuật histogram + ngăn xếp, O(diện tích phần giao).

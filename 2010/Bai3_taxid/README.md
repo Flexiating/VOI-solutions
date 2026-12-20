@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/taxid](https://oj.vnoi.info/problem/taxid) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Cục p thuộc nhóm g = ⌈p/2⌉. Nhóm g gồm các số trong [1, n] có chữ số lớn nhất (hệ 36) thuộc [c_(g−1), c_g); nhóm cuối dùng c = 36. Cục lẻ lấy số nhỏ thứ q, cục chẵn lấy số lớn thứ q (tức nhỏ thứ tổng − q + 1).

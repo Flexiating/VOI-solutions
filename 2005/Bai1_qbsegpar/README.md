@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qbsegpar](https://oj.vnoi.info/problem/qbsegpar) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Chặt nhị phân M. Với M cố định, đoạn (j, i] hợp lệ khi S[i] − S[j] ≤ M, tức S[j] ≥ S[i] − M (S là tổng tiền tố). Tính lo[i] và hi[i] = số đoạn ít nhất và nhiều nhất để chia a[1..i] với mọi đoạn có tổng ≤ M; lấy min/max trên các j có S[j] ≥ S[i] − M bằng cây Fenwick theo thứ tự nén của S.

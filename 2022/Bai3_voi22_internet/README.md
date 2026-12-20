@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi22_internet](https://oj.vnoi.info/problem/voi22_internet) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Xét đồ thị đầy đủ, trọng số cạnh là khoảng cách Manhattan. Chạy Kruskal: các cạnh ≤ s đã nối sẵn (miễn phí); k lần nối tiếp theo của Kruskal cho chi phí nhỏ nhất để giảm k thành phần (tính chất tham lam của cây khung nhỏ nhất).

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qbcirarc](https://oj.vnoi.info/problem/qbcirarc) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Kênh xung yếu nằm trên mọi mạch vòng, nên trước hết tìm một mạch vòng C bất kỳ bằng DFS (cạnh quay lui về đỉnh đang trên ngăn xếp). Chỉ các kênh của C (không quá n kênh) có thể xung yếu. Với mỗi kênh e của C, bỏ e rồi kiểm tra đồ thị còn chu trình không bằng DFS ba màu; nếu hết chu trình thì e xung yếu. O(n·(n + m)). Không có kênh nào (kể cả khi mạng không có mạch vòng) thì in −1.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi22_paint](https://oj.vnoi.info/problem/voi22_paint) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Các đa giác không có điểm chung nhưng có thể lồng nhau, tạo thành một cây lồng nhau (gốc là bảng vẽ). Vùng tô chứa điểm nằm trong đa giác c (hoặc bảng vẽ) có diện tích = diện tích c − tổng diện tích các con trực tiếp của c.

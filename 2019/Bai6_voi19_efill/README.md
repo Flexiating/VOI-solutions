@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi19_efill](https://oj.vnoi.info/problem/voi19_efill) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Hai phần độc lập.

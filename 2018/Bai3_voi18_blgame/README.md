@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi18_blgame](https://oj.vnoi.info/problem/voi18_blgame) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Trạng thái của khối hộp = ô góc trái trên + cách đặt (kích thước theo hàng R, theo cột C, chiều cao H) — 6 hoán vị của (a, b, c), tổng cộng ≤ 6·m·n trạng thái. BFS từ trạng thái ban đầu.

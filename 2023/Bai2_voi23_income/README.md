@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi23_income](https://oj.vnoi.info/problem/voi23_income) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Xem hộ i có cạnh tới mọi j ∈ [L_i, R_i]. Khi đó A_i^(t) là max A_j trên các j đi tới được trong ≤ t bước. Gọi F_i là max trên mọi đỉnh tới được; A_i đổi lần cuối ở năm d_i = khoảng cách ngắn nhất từ i tới một j có A_j = F_i. Đáp số = max d_i + 1.

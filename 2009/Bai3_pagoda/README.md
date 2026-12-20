@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/pagoda](https://oj.vnoi.info/problem/pagoda) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Đặt M = max(A, B) và V = số đảo của min(đảo A, đảo B). Cần hoán vị X của các chữ số của C sao cho X > M (so từ trái) và X nhỏ hơn V khi so từ phải sang; X nhỏ nhất.

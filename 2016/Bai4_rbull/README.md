@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/rbull](https://oj.vnoi.info/problem/rbull) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Với mỗi tâm, bán kính hợp lệ có tính đơn điệu (hình thoi lớn chứa hình thoi nhỏ), nên chỉ cần bán kính lớn nhất hợp lệ.

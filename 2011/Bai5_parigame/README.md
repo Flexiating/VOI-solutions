@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/parigame](https://oj.vnoi.info/problem/parigame) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Trạng thái trò chơi là bảng con gồm r dòng đầu và c cột đầu. Từ (r, c) có thể đi tới (r−1, c) nếu dòng r (trên c cột) có tổng chẵn, hoặc tới (r, c−1) nếu cột c (trên r dòng) có tổng chẵn. Hai điều kiện thắng trong đề đều có nghĩa là đối thủ không còn nước đi (bảng rỗng hoặc dòng cuối và cột cuối đều lẻ), nên đây là trò chơi "ai hết nước đi thì thua".

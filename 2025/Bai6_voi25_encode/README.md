@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi25_encode](https://oj.vnoi.info/problem/voi25_encode) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Dãy L cho mảng hậu tố: sa[i] = N − L_i + 1. Dãy S có mảng hậu tố này khi S[sa[1]] ≤ S[sa[2]] ≤ … ≤ S[sa[N]], và bắt buộc '<' tại cặp (i, i+1) khi rank[sa[i] + 1] > rank[sa[i+1] + 1] (hậu tố rỗng có rank nhỏ nhất). Gọi d là số cặp bắt buộc '<', số dãy là C(N + K − 1 − d, N).

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qbrobot](https://oj.vnoi.info/problem/qbrobot) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Trước hết tính T* = thời gian nhỏ nhất từ 1 tới n bằng Dijkstra từ 1 và từ n. Chỉ giữ các cạnh nằm trên một đường đi nhanh nhất (d1[u] + t + dn[v] = T*); chúng tạo DAG theo d1 tăng dần, và mọi đường trong DAG đều là đường đơn.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi18_robot](https://oj.vnoi.info/problem/voi18_robot) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Vật cản chỉ nằm trong mê cung N×N, nên ngoài hộp [0, N+1]² robot luôn đi thẳng. Nếu robot bắt đầu ngoài hộp: nó đi lên, chỉ vào được hộp khi đang ở ngay dưới hộp; nhảy thẳng tới điểm vào (hoặc trả lời luôn nếu S hết trước).

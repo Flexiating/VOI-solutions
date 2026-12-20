@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/tours13](https://oj.vnoi.info/problem/tours13) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Hành trình rẻ nhất qua i là một chu trình: đi từ i tới u bằng đường ngắn nhất rồi quay về bằng cạnh u → i. Vậy đáp án cho i = min(dist(i, u) + c(u, i)) trên mọi cạnh u → i, với dist tính bằng Dijkstra xuất phát từ i.

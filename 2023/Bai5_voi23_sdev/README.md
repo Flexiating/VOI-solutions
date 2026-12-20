@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi23_sdev](https://oj.vnoi.info/problem/voi23_sdev) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Chặt nhị phân đáp số D: đếm số điểm nguyên thuộc hợp các hình chữ nhật có x + y ≤ D, so với K.

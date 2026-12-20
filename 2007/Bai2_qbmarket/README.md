@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qbmarket](https://oj.vnoi.info/problem/qbmarket) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Bài toán đếm số cách của balo có giới hạn số lượng: dp[v] = số cách mua với tổng tiền v. Thêm mặt hàng (c, m): dp_mới[v] = dp[v] + dp[v−c] + … + dp[v−m·c]. Với mỗi số dư r theo mod c, duyệt v = r, r+c, … và giữ tổng trượt của m+1 giá trị gần nhất. O(n·s) ≈ 5·10^7.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/bonus13](https://oj.vnoi.info/problem/bonus13) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Theo định nghĩa trong đề, các quân khống chế "tất cả" ô cùng hàng/cột/chéo, tức là không bị chặn. Khi đó với mỗi loại quân và mỗi ô, tập ô bị khống chế là một mặt nạ 64 bit cố định.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/fibval](https://oj.vnoi.info/problem/fibval) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Nốt nhạc chỉ phụ thuộc F_i mod 7, và dãy F_i mod 7 tuần hoàn với chu kỳ 16 (chu kỳ Pisano của 7).

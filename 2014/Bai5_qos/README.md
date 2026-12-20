@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/qos](https://oj.vnoi.info/problem/qos) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Tính d[v] = độ trễ nhỏ nhất từ v tới t (Dijkstra trên đồ thị ngược). Với cạnh v→w, gọi phí dư r = c + d[w] − d[v] ≥ 0; một đường từ 1 tới t thỏa QoS ⇔ tổng phí dư ≤ Cmin. Mọi chu trình có ít nhất 2 cạnh nên tốn ≥ 2·Cmin > Cmin, vì vậy các đường thỏa mãn đều là đường đơn.

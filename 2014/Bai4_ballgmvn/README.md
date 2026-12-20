@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/ballgmvn](https://oj.vnoi.info/problem/ballgmvn) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Với mỗi bi p, tính hướng từ p tới mọi bi khác, chuẩn hóa (chia gcd, đổi dấu để hướng ngược chiều trùng nhau). Các bi cùng hướng thẳng hàng với p. Sắp theo hướng; trong mỗi nhóm có ≥ 2 bi, nếu có bi khác màu p thì ba bi (p, bi đó, một bi khác trong nhóm) không cùng màu — đúng yêu cầu. Mọi bộ ba hợp lệ đều được tìm thấy từ bất kỳ đỉnh nào của nó. O(N² log N) với N = 2n ≤ 2000.

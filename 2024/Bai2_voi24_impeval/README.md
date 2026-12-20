@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi24_impeval](https://oj.vnoi.info/problem/voi24_impeval) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Tính d1, d2 bằng Dijkstra từ 1 và 2. Khi giảm cạnh (u, v): d1'(u) = min(d1(u), d1(v) + w'), tương tự d2'(u). Nhận xét quan trọng: mọi Y ≠ u có d1'(Y) ≤ d1'(u) thì đường ngắn nhất mới tới Y không đi qua cạnh vừa sửa (nếu đi qua thì d1'(Y) > d1'(u)), nên d1'(Y) = d1(Y). Vì vậy hạng mới của u = số Y có d1(Y) ≤ d1'(u) và d2(Y) ≤ d2'(u) theo khoảng cách CŨ (cộng 1 nếu chính u không được đếm). Tương tự cho v.

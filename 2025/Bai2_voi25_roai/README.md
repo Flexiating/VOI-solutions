@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi25_roai](https://oj.vnoi.info/problem/voi25_roai) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Robot ở (u, 2) nhìn thấy (v, 0) khi đoạn thẳng cắt y = 1 tại x = (u + v)/2 nằm trong khe hở G (phần [0, N] không có tấm chắn); hai vách biên chặn mọi tia cắt y = 1 ngoài [0, N]. Vậy một robot thấy tập 2G − u, dài 2|G|. Hai robot cách nhau d thì phần chung dài |2G ∩ (2G + d)| = F(d). Đáp án = 4|G| − min F(d) với d = 1..N.

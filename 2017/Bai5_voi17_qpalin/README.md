@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi17_qpalin](https://oj.vnoi.info/problem/voi17_qpalin) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Một xâu là đối xứng cấp 0 khi và chỉ khi có tối đa một kí tự xuất hiện lẻ lần, nên chỉ cần mặt nạ chẵn/lẻ của số lần xuất hiện (|Ω| ≤ 5 → 32 mặt nạ).

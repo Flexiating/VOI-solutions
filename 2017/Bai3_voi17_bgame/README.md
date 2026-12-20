@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi17_bgame](https://oj.vnoi.info/problem/voi17_bgame) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Một cạnh e thuộc một đường đi khép kín không lặp cạnh có mọi cạnh ≥ x khi và chỉ khi e nằm trên một chu trình của đồ thị gồm các cạnh trọng số ≥ x. Gọi best(e) là x lớn nhất như vậy; đáp án = max_e (w(e) + best(e)) (lấy e là cạnh lớn nhất của đường tối ưu).

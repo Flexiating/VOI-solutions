@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi23_adn](https://oj.vnoi.info/problem/voi23_adn) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Số đoạn phức tạp = tổng số đoạn − số đoạn chỉ có một loại kí tự. Nên cần làm lớn nhất Σ len·(len+1)/2 trên các run.

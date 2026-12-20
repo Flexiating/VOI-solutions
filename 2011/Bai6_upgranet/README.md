@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/upgranet](https://oj.vnoi.info/problem/upgranet) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Thông lượng lớn nhất giữa hai máy bằng giá trị nhỏ nhất trên đường đi giữa chúng trong cây khung LỚN nhất (Kruskal theo trọng số giảm dần).

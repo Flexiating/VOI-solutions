@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi17_virus](https://oj.vnoi.info/problem/voi17_virus) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Đoạn [p, p+L−1] so với đoạn ngay sau nó [p+L, p+2L−1]: số vị trí khác nhau = số j trong cửa sổ độ dài L bắt đầu ở p có T[j] ≠ T[j+L].

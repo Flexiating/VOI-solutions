@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi23_food](https://oj.vnoi.info/problem/voi23_food) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Điều kiện quản lý nghĩa là tập vùng canh tác là một cây con chứa gốc. Xếp đỉnh theo thứ tự DFS; dp[i][r] = chi phí nhỏ nhất để lấy thêm ít nhất r tấn từ các đỉnh thứ i..N:

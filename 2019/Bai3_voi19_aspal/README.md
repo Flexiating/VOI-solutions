@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi19_aspal](https://oj.vnoi.info/problem/voi19_aspal) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Dãy siêu đối xứng độ dài k có dạng S = L + (giữa) + L, với L = X + (tâm) + đảo(X), |X| = ⌊k/4⌋. Vì vậy mỗi chữ số xuất hiện 4·(số lần trong X) + 2·[là tâm] + [là giữa] lần. Một dãy gần siêu đối xứng khi và chỉ khi số dư mod 4 của số lần xuất hiện các chữ số là: k mod 4 = 0: tất cả bằng 0; = 1: đúng một chữ số dư 1; = 2: đúng một chữ số dư 2; = 3: một chữ số dư 3, hoặc một chữ số dư 1 và một chữ số dư 2.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi26_light](https://oj.vnoi.info/problem/voi26_light) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Các đèn cùng trạng thái là như nhau, nên chỉ cần nhớ số đèn đang vàng (n1) và đỏ (n2) trong đoạn; số đèn tắt là phần còn lại. Mỗi thao tác chọn X đèn xoay thuận và Y đèn xoay ngược, chỉ cần biết lấy bao nhiêu đèn từ mỗi lớp, nên có ít bước chuyển (gộp các bước trùng nhau).

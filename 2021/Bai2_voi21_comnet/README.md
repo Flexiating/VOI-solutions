@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi21_comnet](https://oj.vnoi.info/problem/voi21_comnet) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Số kênh ít nhất là số cạnh của cây Steiner (hợp các đường đi) của k đỉnh. Quy hoạch động trên cây: f[v][j][s] = số cách chọn j đỉnh trong cây con v sao cho hợp các đường đi tới v có s cạnh; ghép con c bằng tích chập theo (j, s), con c được cộng thêm cạnh (v, c).

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi23_robot](https://oj.vnoi.info/problem/voi23_robot) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Sân không có vật cản, nên khoảng cách là Manhattan. Chỉ cần xét các cột có trạm. Gọi gL_p[r] là khoảng cách từ ô (r, p) tới trạm gần nhất ở các cột ≤ p: gL_p = min(own_p, gL_cột trước + khoảng cách hai cột), với own_p là khoảng cách tới trạm cùng cột (≤ W − 1). Tương tự gR từ phải sang.

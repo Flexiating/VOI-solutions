@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi24_noel](https://oj.vnoi.info/problem/voi24_noel) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Gọi f(i) là số cách chia hậu tố bắt đầu ở i (trong [L, R]). Thứ tự từ điển ngược nghĩa là đoạn đầu dài hơn đứng trước. Vì C_i ≠ C_{i+1} nên mỗi đoạn dài được ít nhất 2, suy ra f(i) ≥ f(i+1) + f(i+2): f tăng ít nhất như Fibonacci, nên f(i) > 10^17 khi i cách R hơn 100.

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/tfield](https://oj.vnoi.info/problem/tfield) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Các biên ngoài lồng nhau nên sắp đa giác theo diện tích tăng dần là đúng thứ tự từ trong ra ngoài; khoang thứ i là vành giữa đa giác i và i − 1, diện tích khoang = hiệu hai diện tích. Diện tích tính bằng công thức shoelace với số nguyên (nhân đôi, __int128), in ra X/2 với một chữ số thập phân là chính xác.

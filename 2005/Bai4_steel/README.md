@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/steel](https://oj.vnoi.info/problem/steel) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Nhận xét chính: vì đường thẳng của hai cạnh không kề nhau không cắt nhau trong tấm thép, nhát cắt theo cạnh e gồm chính cạnh e cộng hai phần kéo dài ở hai đầu. Phần kéo dài qua đỉnh v (chung với cạnh kề f) bằng 0 nếu f đã được cắt trước, ngược lại nó kéo tới biên tấm thép.

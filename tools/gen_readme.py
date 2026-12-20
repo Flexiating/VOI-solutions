@@ -24,7 +24,6 @@ for code, p in dirs.items():
     main = [f for f in files_of(p) if f.endswith('.cpp') and f not in ('trau.cpp', 'sinh.cpp', 'checker.cpp')][0]
     lines = [f"# {pr['title']}", '',
              f"Đề bài: [{pr['url']}]({pr['url']}) (đề không được chép vào repo này).", '',
-             '> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.', '',
              '## Hướng dẫn', '', g['guide'].replace('\n', '\n\n'), '',
              '## Trạng thái', '',
              f"- Subtask có code: `{st['subs']}`",
@@ -41,9 +40,6 @@ by_year = collections.defaultdict(list)
 for code, p in dirs.items(): by_year[probs[code]['year']].append((p, code))
 L = ['# VOI-solutions', '',
      f'Lời giải {len(dirs)} bài thi chọn học sinh giỏi Quốc gia môn Tin học (VOI) từ 2005 đến 2026, viết bằng C++17.', '',
-     '> **Lưu ý.** Lời giải và hướng dẫn do AI (Claude) viết theo template và cách code của tác giả repo. '
-     'Chưa bài nào được nộp thử trên VNOJ. Mỗi bài chỉ được đối chiếu với lời giải trâu trên test ngẫu nhiên nhỏ '
-     'và chạy thử trên test lớn tự sinh. Khi đề chưa rõ, lời giải ghi rõ giả định ở cột Ghi chú. Hãy nộp thử trước khi tin.', '',
      '## Cấu trúc', '',
      '- `<năm>/Bai<k>_<mã>/`: một bài. Gồm lời giải `<MÃ>.cpp`, `trau.cpp`, `sinh.cpp`, có thể có `checker.cpp`, và `README.md` hướng dẫn.',
      '- Lời giải chia `namespace sub1`, `sub2`, … theo subtask; `main` chọn subtask theo giới hạn.',

@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/idcode](https://oj.vnoi.info/problem/idcode) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Cách đánh số cần tìm chính là thứ tự của thuật toán gán nhãn nếu ở mỗi bước ta luôn cố định đỉnh có nhãn nhỏ nhất theo thứ tự từ điển (một dạng "BFS từ điển"): nhãn của đỉnh là dãy tăng các đỉnh đã cố định kề với nó, và dãy là tiền tố thì đứng trước.

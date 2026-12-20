@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/vodivide](https://oj.vnoi.info/problem/vodivide) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Sơn luôn nhận đồng có a nhỏ hơn trong cặp. Một tập S gồm N/2 đồng của Sơn làm được khi mỗi đồng trong S ghép được với một đồng ngoài S có a lớn hơn. Theo định lý Hall, sau khi sắp các đồng theo a giảm dần, điều đó tương đương: mọi tiền tố độ dài i chứa không quá ⌊i/2⌋ đồng của S.

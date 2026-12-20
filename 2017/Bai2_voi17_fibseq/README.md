@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/voi17_fibseq](https://oj.vnoi.info/problem/voi17_fibseq) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Luôn có đáp án vì k ≤ n. Xét k số đầu F_i, …, F_{i+k−1} và k+1 tổng tiền tố P_0 = 0, P_1, …, P_k theo mod k: theo nguyên lý Dirichlet có hai tổng bằng nhau P_l ≡ P_j, nên đoạn F_{i+l}, …, F_{i+j−1} có tổng chia hết cho k.

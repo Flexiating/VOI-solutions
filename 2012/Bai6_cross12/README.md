@@ -2,8 +2,6 @@
 
 Đề bài: [https://oj.vnoi.info/problem/cross12](https://oj.vnoi.info/problem/cross12) (đề không được chép vào repo này).
 
-> Lời giải và hướng dẫn do AI (Claude) viết theo template của tác giả, **chưa nộp thử trên VNOJ** và chưa được người duyệt.
-
 ## Hướng dẫn
 
 Thời gian qua cầu của mỗi người chỉ phụ thuộc r (≤ 100 giá trị khác nhau): đi tham lam, mỗi bước nhảy tới đoạn tốt xa nhất trong tầm r. Chiều về đối xứng nên tốn cùng thời gian.
