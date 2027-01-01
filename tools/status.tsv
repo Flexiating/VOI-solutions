@@ -1,4 +1,10 @@
 code	nam	bai	subs	kiem_tra	ghi_chu
+voi27_task	2027	1	sub1,sub23,sub4	mau+trau(400x3)+lon 0.05s	hang doi don dieu
+voi27_string	2027	2	sub2,sub5	mau+trau(400x2)+lon 0.9s	cay ben vung + bam, offline
+voi27_lkcandy	2027	3	sub12,sub6	mau+trau(1000x2)+lon 1.1s (5 truong hop N = 200000)	Hall/Konig + heap
+voi27_trip	2027	4	sub13,sub4	mau+trau(400x2)+lon 0.05s	duong kinh cay
+voi27_decor	2027	5	sub12,sub5	mau+trau(400x2)+lon 0.03s	hai dai luong bat bien
+voi27_bonus	2027	6	sub1,full	mau+trau(300)+6 bang cho san: T >= G	luyen kim, khong chung minh toi uu; checker
 voi26_light	2026	1	sub1,sub23,sub4	mau+trau(300x4)+test lon 0.4s	sub4: BFS chung, z<=20 (kiem bang may)
 voi26_gift	2026	2	sub1,sub3,sub5	mau+trau(300x3)	persistent seg theo T
 voi26_post	2026	3	sub3,sub6	mau+trau(400x2)+lon 0.64s	good subsegments

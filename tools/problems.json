@@ -1,5 +1,47 @@
 [
  {
+  "code": "voi27_task",
+  "title": "VOI 27 Bài 1 - Công việc",
+  "url": "https://staging.minhfxb-cp.pages.dev/problems/voi-2027-task",
+  "year": 2027,
+  "label": "Bài 1"
+ },
+ {
+  "code": "voi27_string",
+  "title": "VOI 27 Bài 2 - Thao tác xâu",
+  "url": "https://staging.minhfxb-cp.pages.dev/problems/voi-2027-string",
+  "year": 2027,
+  "label": "Bài 2"
+ },
+ {
+  "code": "voi27_lkcandy",
+  "title": "VOI 27 Bài 3 - Kẹo may mắn",
+  "url": "https://staging.minhfxb-cp.pages.dev/problems/voi-2027-lkcandy",
+  "year": 2027,
+  "label": "Bài 3"
+ },
+ {
+  "code": "voi27_trip",
+  "title": "VOI 27 Bài 4 - Du lịch",
+  "url": "https://staging.minhfxb-cp.pages.dev/problems/voi-2027-trip",
+  "year": 2027,
+  "label": "Bài 4"
+ },
+ {
+  "code": "voi27_decor",
+  "title": "VOI 27 Bài 5 - Trang trí",
+  "url": "https://staging.minhfxb-cp.pages.dev/problems/voi-2027-decor",
+  "year": 2027,
+  "label": "Bài 5"
+ },
+ {
+  "code": "voi27_bonus",
+  "title": "VOI 27 Bài 6 - Phần thưởng",
+  "url": "https://staging.minhfxb-cp.pages.dev/problems/voi-2027-bonus",
+  "year": 2027,
+  "label": "Bài 6"
+ },
+ {
   "code": "voi26_light",
   "title": "VOI 26 Bài 1 - Dãy đèn",
   "url": "https://oj.vnoi.info/problem/voi26_light",
