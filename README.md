@@ -1,12 +1,12 @@
 # VOI-solutions
 
-Lời giải 119 bài thi chọn học sinh giỏi Quốc gia môn Tin học (VOI) từ 2005 đến 2026, viết bằng C++17.
+Lời giải 125 bài thi chọn học sinh giỏi Quốc gia môn Tin học (VOI) từ 2005 đến 2027, viết bằng C++17.
 
 ## Cấu trúc
 
 - `<năm>/Bai<k>_<mã>/`: một bài. Gồm lời giải `<MÃ>.cpp`, `trau.cpp`, `sinh.cpp`, có thể có `checker.cpp`, và `README.md` hướng dẫn.
 - Lời giải chia `namespace sub1`, `sub2`, … theo subtask; `main` chọn subtask theo giới hạn.
-- Đề bài không có trong repo. Mỗi bài có link tới VNOJ.
+- Đề bài không có trong repo. Mỗi bài có link tới VNOJ; riêng VOI 2027 link tới trang Minhfxb CP.
 
 ## Đối chiếu với trâu
 
@@ -18,6 +18,17 @@ tools/stress.sh 2026/Bai1_voi26_light 300 sub1   # ép chạy một subtask (bi�
 Mặc định dùng `g++-16`; đổi bằng biến `CXX`, ví dụ `CXX=g++ tools/stress.sh ...`.
 
 ## Danh sách bài
+
+### 2027
+
+| Bài | Lời giải | Subtask | Đã kiểm tra | Ghi chú |
+|---|---|---|---|---|
+| [Bài 1 – Công việc](https://staging.minhfxb-cp.pages.dev/problems/voi-2027-task) | [Bai1_voi27_task](2027/Bai1_voi27_task) | `sub1,sub23,sub4` | mau+trau(400x3)+lon 0.05s | hang doi don dieu |
+| [Bài 2 – Thao tác xâu](https://staging.minhfxb-cp.pages.dev/problems/voi-2027-string) | [Bai2_voi27_string](2027/Bai2_voi27_string) | `sub2,sub5` | mau+trau(400x2)+lon 0.9s | cay ben vung + bam, offline |
+| [Bài 3 – Kẹo may mắn](https://staging.minhfxb-cp.pages.dev/problems/voi-2027-lkcandy) | [Bai3_voi27_lkcandy](2027/Bai3_voi27_lkcandy) | `sub12,sub6` | mau+trau(1000x2)+lon 1.1s (5 truong hop N = 200000) | Hall/Konig + heap |
+| [Bài 4 – Du lịch](https://staging.minhfxb-cp.pages.dev/problems/voi-2027-trip) | [Bai4_voi27_trip](2027/Bai4_voi27_trip) | `sub13,sub4` | mau+trau(400x2)+lon 0.05s | duong kinh cay |
+| [Bài 5 – Trang trí](https://staging.minhfxb-cp.pages.dev/problems/voi-2027-decor) | [Bai5_voi27_decor](2027/Bai5_voi27_decor) | `sub12,sub5` | mau+trau(400x2)+lon 0.03s | hai dai luong bat bien |
+| [Bài 6 – Phần thưởng](https://staging.minhfxb-cp.pages.dev/problems/voi-2027-bonus) | [Bai6_voi27_bonus](2027/Bai6_voi27_bonus) | `sub1,full` | mau+trau(300)+6 bang cho san: T >= G | luyen kim, khong chung minh toi uu; checker |
 
 ### 2026
 
@@ -250,5 +261,5 @@ Mặc định dùng `g++-16`; đổi bằng biến `CXX`, ví dụ `CXX=g++ tool
 
 ## Nguồn
 
-- Đề bài: kỳ thi VOI của Bộ Giáo dục và Đào tạo; bản đề trực tuyến trên [VNOJ](https://oj.vnoi.info).
+- Đề bài: kỳ thi VOI của Bộ Giáo dục và Đào tạo; bản đề trực tuyến trên [VNOJ](https://oj.vnoi.info), đề 2027 viết lại trên Minhfxb CP.
 - Thư mục `tools/`: script đối chiếu, template, dữ liệu sinh README (`gen_readme.py`).

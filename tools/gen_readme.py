@@ -39,11 +39,11 @@ for code, p in dirs.items():
 by_year = collections.defaultdict(list)
 for code, p in dirs.items(): by_year[probs[code]['year']].append((p, code))
 L = ['# VOI-solutions', '',
-     f'Lời giải {len(dirs)} bài thi chọn học sinh giỏi Quốc gia môn Tin học (VOI) từ 2005 đến 2026, viết bằng C++17.', '',
+     f'Lời giải {len(dirs)} bài thi chọn học sinh giỏi Quốc gia môn Tin học (VOI) từ 2005 đến 2027, viết bằng C++17.', '',
      '## Cấu trúc', '',
      '- `<năm>/Bai<k>_<mã>/`: một bài. Gồm lời giải `<MÃ>.cpp`, `trau.cpp`, `sinh.cpp`, có thể có `checker.cpp`, và `README.md` hướng dẫn.',
      '- Lời giải chia `namespace sub1`, `sub2`, … theo subtask; `main` chọn subtask theo giới hạn.',
-     '- Đề bài không có trong repo. Mỗi bài có link tới VNOJ.', '',
+     '- Đề bài không có trong repo. Mỗi bài có link tới VNOJ; riêng VOI 2027 link tới trang Minhfxb CP.', '',
      '## Đối chiếu với trâu', '',
      '```bash',
      'tools/stress.sh 2026/Bai1_voi26_light 300        # tự chọn subtask theo test',
@@ -59,7 +59,7 @@ for y in sorted(by_year, reverse=True):
         L.append(f"| [{pr['label']} – {name}]({pr['url']}) | [{os.path.basename(p)}]({p}) | `{st['subs']}` | {st['kiem_tra']} | {st.get('ghi_chu','')} |")
     L.append('')
 L += ['## Nguồn', '',
-      '- Đề bài: kỳ thi VOI của Bộ Giáo dục và Đào tạo; bản đề trực tuyến trên [VNOJ](https://oj.vnoi.info).',
+      '- Đề bài: kỳ thi VOI của Bộ Giáo dục và Đào tạo; bản đề trực tuyến trên [VNOJ](https://oj.vnoi.info), đề 2027 viết lại trên Minhfxb CP.',
       '- Thư mục `tools/`: script đối chiếu, template, dữ liệu sinh README (`gen_readme.py`).', '']
 open('README.md', 'w').write('\n'.join(L))
 print('ok', len(dirs))
